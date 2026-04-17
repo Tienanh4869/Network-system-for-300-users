@@ -65,4 +65,3 @@ If you want to modify the diagrams, open:
 ## Author / Team
 
 Maintained by **Tienanh4869**.  
-(Optionally add team members and course/class info here.)
